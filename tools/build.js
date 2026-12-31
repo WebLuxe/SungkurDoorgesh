@@ -63,11 +63,11 @@ function head({ file, title, desc, extra = "", home = false }) {
 ${EARLY}<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@1,62..125,900&amp;display=swap">
-<link rel="stylesheet" href="css/site.css?v=12">
-<link rel="stylesheet" href="css/intro.css?v=12">
-<link rel="stylesheet" href="css/motion.css?v=12">
-${extra}<script src="js/site.js?v=12" defer></script>
-<script src="js/intro.js?v=12" defer></script>
+<link rel="stylesheet" href="css/site.css?v=13">
+<link rel="stylesheet" href="css/intro.css?v=13">
+<link rel="stylesheet" href="css/motion.css?v=13">
+${extra}<script src="js/site.js?v=13" defer></script>
+<script src="js/intro.js?v=13" defer></script>
 </head>`;
 }
 
@@ -216,10 +216,10 @@ const homeMain = `${heroHtml}
   <div class="wrap">
     <div class="sec-head">
       <div><p class="eyebrow" data-reveal>Real footage</p><h2 id="reel-title" class="h2" data-reveal="2">Caught <span class="hl">on camera.</span></h2></div>
-      <p class="lede" data-reveal="3">Car edits, the bench, the garage and the nights out.</p>
+      <p class="lede" data-reveal="3">Car edits, bench builds and nights out.</p>
     </div>
   </div>
-  <div class="reel" data-reveal>
+  <div class="reel wrap" data-reveal>
     <figure class="clip"><div class="frame"><video muted loop playsinline preload="none" poster="assets/video/real/edit-m5.jpg" data-src="assets/video/real/edit-m5.mp4" aria-label="Car edit of a black BMW M5 with the name Doorgesh Sungkur behind it"></video></div><figcaption><span>01</span>M5 edit</figcaption></figure>
     <figure class="clip"><div class="frame"><video muted loop playsinline preload="none" poster="assets/video/real/system.jpg" data-src="assets/video/real/system.mp4" aria-label="A hand-wired sound system showing the name Doorgesh on a small screen"></video></div><figcaption><span>02</span>New sound system</figcaption></figure>
     <figure class="clip"><div class="frame"><video muted loop playsinline preload="none" poster="assets/video/real/edit-evo.jpg" data-src="assets/video/real/edit-evo.mp4" aria-label="Car edit of a blue Mitsubishi Lancer Evolution at sunset"></video></div><figcaption><span>03</span>Evo edit</figcaption></figure>

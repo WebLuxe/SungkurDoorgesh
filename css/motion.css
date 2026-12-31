@@ -212,3 +212,13 @@ html.intro .cue{opacity:0;transition:none}
   .js [data-reveal] img,.js [data-reveal] video{transition:filter .35s}
   .js .tile[data-reveal]:not(.in) img,.js .frame[data-reveal]:not(.in) img,.js .frame[data-reveal]:not(.in) video,.js .pcard[data-reveal]:not(.in) img,.js .pcard[data-reveal]:not(.in) video,.js .site__shot[data-reveal]:not(.in) img,.js .reel[data-reveal]:not(.in) video{transform:none}
 }
+
+/* "Caught on camera": a grid that stays on screen (5 across on computers, 2 across on phones and tablets) */
+.reel{grid-auto-flow:row;grid-auto-columns:auto;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(18px,2.6svh,28px) clamp(12px,1.4vw,20px);overflow:visible;scroll-snap-type:none;padding-bottom:0}
+.clip .frame{height:auto;aspect-ratio:3/4;max-height:calc((100svh - var(--navh) - 170px) / 2);width:100%}
+html.snap .reel{touch-action:auto}
+@media (max-width:900px){
+  .reel{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .clip .frame{max-height:none}
+  .clip figcaption{font-size:15px;gap:8px;margin-top:10px}
+}
