@@ -264,6 +264,8 @@
     pads.forEach(function (p) {
       p.addEventListener("pointerdown", function (e) { e.preventDefault(); hit(p); });
       p.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); hit(p); } });
+      p.addEventListener("keyup", function (e) { if (e.key === " ") e.preventDefault(); });   // no second hit from the browser's own click
+      p.addEventListener("click", function (e) { if (e.detail === 0) hit(p); });              // screen readers and voice control may send only a click
     });
     window.addEventListener("keydown", function (e) {
       if (e.repeat || e.metaKey || e.ctrlKey || e.altKey || /input|textarea|select/i.test(e.target.tagName)) return;
@@ -468,6 +470,9 @@
     var wLast = 0, wAbs = 0;
     addEventListener("wheel", function (e) {
       if (e.ctrlKey || inOverlay(e.target)) return;
+      // a long message in the contact form scrolls by itself
+      var ta = e.target.closest && e.target.closest("textarea");
+      if (ta && ta.scrollHeight > ta.clientHeight + 1 && !locked()) return;
       if (e.target.closest && e.target.closest(".reel") && Math.abs(e.deltaX) > Math.abs(e.deltaY)) return;
       e.preventDefault();
       var now = performance.now(), abs = Math.abs(e.deltaY), gap = now - wLast, prev = wAbs;

@@ -2,6 +2,13 @@
 const fs = require("fs");
 const path = require("path");
 const OUT = process.argv[2];
+const SITE = "https://webluxe.github.io/SungkurDoorgesh/";
+// GitHub Pages serves 404.html at whatever address was asked for, so its links must start from the site root
+const fromRoot = (h) => {
+  const root = new URL(SITE).pathname;
+  return h.replace(/\b(href|src)="(?!https?:|#|\/|data:)/g, `$1="${root}`)
+    .replace(/\bsrcset="([^"]*)"/g, (m, s) => `srcset="${s.replace(/(^|, )assets\//g, `$1${root}assets/`)}"`);
+};
 
 const CDN = "https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261117_";
 const RAIN = CDN + "063703_04e54df7-2236-4dff-b95b-a9a34c1f78ec.mp4";
@@ -33,7 +40,7 @@ const FILM = `<div class="film" id="film">
 </div>
 <div class="flash" id="flash" aria-hidden="true"></div>
 `;
-function head({ title, desc, extra = "", home = false }) {
+function head({ file, title, desc, extra = "", home = false }) {
   return `<!doctype html>
 <html lang="en"${home ? ' data-page="home"' : ""}>
 <head>
@@ -45,7 +52,10 @@ function head({ title, desc, extra = "", home = false }) {
 <meta property="og:title" content="${title}">
 <meta property="og:description" content="${desc}">
 <meta property="og:type" content="website">
-<meta property="og:image" content="assets/img/doorgesh-4-sunset.webp">
+<meta property="og:image" content="${SITE}assets/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="960">${file === "404.html" ? "" : `
+<meta property="og:url" content="${SITE}${file === "index.html" ? "" : file}">`}
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://images.higgs.ai" crossorigin>
 <link rel="preconnect" href="https://d8j0ntlcm91z4.cloudfront.net" crossorigin>
@@ -53,11 +63,11 @@ function head({ title, desc, extra = "", home = false }) {
 ${EARLY}<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@1,62..125,900&amp;display=swap">
-<link rel="stylesheet" href="css/site.css?v=10">
-<link rel="stylesheet" href="css/intro.css?v=10">
-<link rel="stylesheet" href="css/motion.css?v=10">
-${extra}<script src="js/site.js?v=10" defer></script>
-<script src="js/intro.js?v=10" defer></script>
+<link rel="stylesheet" href="css/site.css?v=11">
+<link rel="stylesheet" href="css/intro.css?v=11">
+<link rel="stylesheet" href="css/motion.css?v=11">
+${extra}<script src="js/site.js?v=11" defer></script>
+<script src="js/intro.js?v=11" defer></script>
 </head>`;
 }
 
@@ -115,7 +125,7 @@ const phead = (img, eyebrow, h1, lede, extra = "", style = "") => `<section clas
 </section>`;
 
 function page(file, { title, desc, active, main, extraHead = "", home = false, bodyEnd = "" }) {
-  const html = `${head({ title, desc, extra: extraHead, home })}
+  const html = `${head({ file, title, desc, extra: extraHead, home })}
 <body>
 ${ARRIVE}${home ? FILM : ""}${nav(active)}
 <main id="main">
@@ -125,7 +135,7 @@ ${footer}
 ${bodyEnd}</body>
 </html>
 `;
-  fs.writeFileSync(path.join(OUT, file), html);
+  fs.writeFileSync(path.join(OUT, file), file === "404.html" ? fromRoot(html) : html);
 }
 
 /* =========================================================

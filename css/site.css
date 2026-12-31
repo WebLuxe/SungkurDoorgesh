@@ -583,3 +583,4 @@ ul,ol{padding:0;list-style:none}
 }
 /* touch screens scroll natively: an up/down swipe on the photo deck scrolls the page, a sideways drag still throws the photo */
 @media (pointer:coarse){.card{touch-action:pan-y}}
+.form textarea{overscroll-behavior:contain}
