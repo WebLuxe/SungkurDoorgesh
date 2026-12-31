@@ -63,11 +63,11 @@ function head({ file, title, desc, extra = "", home = false }) {
 ${EARLY}<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@1,62..125,900&amp;display=swap">
-<link rel="stylesheet" href="css/site.css?v=11">
-<link rel="stylesheet" href="css/intro.css?v=11">
-<link rel="stylesheet" href="css/motion.css?v=11">
-${extra}<script src="js/site.js?v=11" defer></script>
-<script src="js/intro.js?v=11" defer></script>
+<link rel="stylesheet" href="css/site.css?v=12">
+<link rel="stylesheet" href="css/intro.css?v=12">
+<link rel="stylesheet" href="css/motion.css?v=12">
+${extra}<script src="js/site.js?v=12" defer></script>
+<script src="js/intro.js?v=12" defer></script>
 </head>`;
 }
 
@@ -216,15 +216,20 @@ const homeMain = `${heroHtml}
   <div class="wrap">
     <div class="sec-head">
       <div><p class="eyebrow" data-reveal>Real footage</p><h2 id="reel-title" class="h2" data-reveal="2">Caught <span class="hl">on camera.</span></h2></div>
-      <p class="lede" data-reveal="3">Straight off my phone: the bench, the garage and the nights out.</p>
+      <p class="lede" data-reveal="3">Car edits, the bench, the garage and the nights out.</p>
     </div>
   </div>
   <div class="reel" data-reveal>
-    <figure class="clip"><div class="frame"><video muted loop playsinline preload="none" poster="assets/video/real/solder.jpg" data-src="assets/video/real/solder.mp4" aria-label="Doorgesh soldering a board at his desk"></video></div><figcaption><span>01</span>On the iron</figcaption></figure>
-    <figure class="clip"><div class="frame"><video muted loop playsinline preload="none" poster="assets/video/real/ee111.jpg" data-src="assets/video/real/ee111.mp4" aria-label="A Corolla EE111 under garage lights, headlights cycling colours"></video></div><figcaption><span>02</span>The EE111</figcaption></figure>
-    <figure class="clip"><div class="frame"><video muted loop playsinline preload="none" poster="assets/video/real/bike.jpg" data-src="assets/video/real/bike.mp4" aria-label="Close-ups of the wrapped Raleigh bicycle with purple spokes"></video></div><figcaption><span>03</span>The Raleigh</figcaption></figure>
-    <figure class="clip"><div class="frame"><video muted loop playsinline preload="none" poster="assets/video/real/leds.jpg" data-src="assets/video/real/leds.mp4" aria-label="An Arduino and breadboard with LEDs flashing"></video></div><figcaption><span>04</span>LEDs on the beat</figcaption></figure>
-    <figure class="clip"><div class="frame"><video muted loop playsinline preload="none" poster="assets/video/real/school.jpg" data-src="assets/video/real/school.mp4" aria-label="A school party under coloured lights"></video></div><figcaption><span>05</span>School nights</figcaption></figure>
+    <figure class="clip"><div class="frame"><video muted loop playsinline preload="none" poster="assets/video/real/edit-m5.jpg" data-src="assets/video/real/edit-m5.mp4" aria-label="Car edit of a black BMW M5 with the name Doorgesh Sungkur behind it"></video></div><figcaption><span>01</span>M5 edit</figcaption></figure>
+    <figure class="clip"><div class="frame"><video muted loop playsinline preload="none" poster="assets/video/real/system.jpg" data-src="assets/video/real/system.mp4" aria-label="A hand-wired sound system showing the name Doorgesh on a small screen"></video></div><figcaption><span>02</span>New sound system</figcaption></figure>
+    <figure class="clip"><div class="frame"><video muted loop playsinline preload="none" poster="assets/video/real/edit-evo.jpg" data-src="assets/video/real/edit-evo.mp4" aria-label="Car edit of a blue Mitsubishi Lancer Evolution at sunset"></video></div><figcaption><span>03</span>Evo edit</figcaption></figure>
+    <figure class="clip"><div class="frame"><video muted loop playsinline preload="none" poster="assets/video/real/underglow.jpg" data-src="assets/video/real/underglow.mp4" aria-label="Colour-changing lights under a sofa and table"></video></div><figcaption><span>04</span>Sofa underglow</figcaption></figure>
+    <figure class="clip"><div class="frame"><video muted loop playsinline preload="none" poster="assets/video/real/edit-lancer.jpg" data-src="assets/video/real/edit-lancer.mp4" aria-label="Car edit of a grey Mitsubishi Lancer in the rain at night"></video></div><figcaption><span>05</span>Lancer edit</figcaption></figure>
+    <figure class="clip"><div class="frame"><video muted loop playsinline preload="none" poster="assets/video/real/solder.jpg" data-src="assets/video/real/solder.mp4" aria-label="Doorgesh soldering a board at his desk"></video></div><figcaption><span>06</span>On the iron</figcaption></figure>
+    <figure class="clip"><div class="frame"><video muted loop playsinline preload="none" poster="assets/video/real/ee111.jpg" data-src="assets/video/real/ee111.mp4" aria-label="A Corolla EE111 under garage lights, headlights cycling colours"></video></div><figcaption><span>07</span>The EE111</figcaption></figure>
+    <figure class="clip"><div class="frame"><video muted loop playsinline preload="none" poster="assets/video/real/bike.jpg" data-src="assets/video/real/bike.mp4" aria-label="Close-ups of the wrapped Raleigh bicycle with purple spokes"></video></div><figcaption><span>08</span>The Raleigh</figcaption></figure>
+    <figure class="clip"><div class="frame"><video muted loop playsinline preload="none" poster="assets/video/real/leds.jpg" data-src="assets/video/real/leds.mp4" aria-label="An Arduino and breadboard with LEDs flashing"></video></div><figcaption><span>09</span>LEDs on the beat</figcaption></figure>
+    <figure class="clip"><div class="frame"><video muted loop playsinline preload="none" poster="assets/video/real/school.jpg" data-src="assets/video/real/school.mp4" aria-label="A school party under coloured lights"></video></div><figcaption><span>10</span>School nights</figcaption></figure>
   </div>
 </section>
 
@@ -309,7 +314,7 @@ page("index.html", {
 /* =========================================================
    BUILDS
    ========================================================= */
-const pcard = (o) => `<button type="button" data-cursor="Open" class="pcard${o.wide ? " wide" : ""}"${o.wide ? ' data-wide="1"' : ""} data-cat="${o.cat}" data-tagline="${o.tagline}" data-uses="${o.uses}" data-reveal>
+const pcard = (o) => `<button type="button" data-cursor="Open" class="pcard${o.wide ? " wide" : ""}"${o.wide ? ' data-wide="1"' : ""} data-cat="${o.cat}" data-tagline="${o.tagline}" data-uses="${o.uses}"${o.sound ? ` data-sound="${o.sound}"` : ""} data-reveal>
         <div class="pcard__art" aria-hidden="true">${o.art}</div>
         <span class="pcard__plus" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M8 3v10M3 8h10"/></svg></span>
         <div class="pcard__body"><p class="pcard__tag">${o.tag}</p><h3>${o.title}</h3><p>${o.short}</p></div>
@@ -319,6 +324,11 @@ const vid = (n) => `<video muted loop playsinline preload="none" poster="assets/
 const mimg = (n) => `<img ${mood(n)} alt="" loading="lazy" decoding="async">`;
 const builds = [
   { wide: 1, cat: "audio hardware", tagline: "Audio hardware", uses: "TPA3116D2|ZK-TB21|ZK-HT21|Custom subwoofer boxes", art: vid("ampcase"), tag: "Audio hardware", title: "Amp &amp; sub systems", short: "High-power class-D boards in custom-built boxes, tuned by ear.", long: "<p>I build and tune amplifier systems on TPA3116D2, ZK-TB21 and ZK-HT21 boards, paired with custom subwoofers and speaker enclosures.</p><p>Every build gets tuned by ear first, then cleaned up with DSP.</p>" },
+  { cat: "audio hardware", sound: "tall", tagline: "New sound system", uses: "Amplifier board|OLED screen|Custom enclosure", art: vid("system"), tag: "Audio hardware<em>New</em>", title: "My new sound system", short: "A hand-wired amp box with my name on its own little screen.", long: "<p>My newest sound system: the amp, the wiring and a small screen that shows my name, all packed into one box I put together by hand.</p><p>Turn the sound on in the player to hear it.</p>" },
+  { cat: "edits", sound: "tall", tagline: "Car edit", uses: "Video editing|Motion text|Colour grading", art: vid("edit-m5"), tag: "Car edit", title: "BMW M5", short: "Black M5, red lights, hard cuts.", long: "<p>A fast-cut edit of a black BMW M5: badges, carbon, tail lights and the full reveal.</p><p>Turn the sound on in the player to hear it.</p>" },
+  { cat: "edits", sound: "tall", tagline: "Car edit", uses: "Video editing|Motion text|Colour grading", art: vid("edit-evo"), tag: "Car edit", title: "Blue Evo", short: "A blue Lancer Evolution at golden hour.", long: "<p>A blue Mitsubishi Lancer Evolution on the road at sunset, from the big wing down to the yellow Brembos.</p><p>Turn the sound on in the player to hear it.</p>" },
+  { cat: "edits", sound: "tall", tagline: "Car edit", uses: "Video editing|Motion text|Colour grading", art: vid("edit-lancer"), tag: "Car edit", title: "Lancer EX", short: "Rain, neon and a grey Lancer.", long: "<p>A grey Mitsubishi Lancer EX at night, with rain, purple smoke and neon.</p><p>Turn the sound on in the player to hear it.</p>" },
+  { wide: 1, cat: "hardware", sound: "wide", tagline: "ARGB lighting", uses: "Addressable LED strips|Remote control", art: vid("underglow"), tag: "ARGB lighting<em>New</em>", title: "Sofa underglow", short: "Colour-changing light under the sofa and the table.", long: "<p>ARGB strips hidden under the sofa and the table, so the whole floor glows and changes colour. Best with the lights off.</p><p>Turn the sound on in the player to hear it.</p>" },
   { cat: "physics hardware", tagline: "1st place · RGSC Science Quest 2026", uses: "High voltage|Electrohydrodynamics|Physics research", art: mimg("ionic"), tag: "Applied physics<em>1st place</em>", title: "The Ionic Engine", short: "Air moved by electricity alone. No propeller, no motor.", long: "<p>A high-voltage atmospheric electrohydrodynamic propulsion project. A strong electric field ionises the air, the ions drift toward a collector and drag the air with them, so it makes thrust with no moving parts.</p><p>It took first place at the 11th Science Quest, the Rajiv Gandhi Science Centre&rsquo;s national competition, with winners announced on 28 May 2026.</p>" },
   { cat: "hardware code", tagline: "Sim rig", uses: "Microcontrollers|Potentiometers|3D-modelled enclosures|Tinkercad", art: mimg("sim"), tag: "Sim rig", title: "EuroSim wheel &amp; shifter", short: "A force-feedback wheel and gear shifter for Euro Truck Simulator 2.", long: "<p>A force-feedback steering wheel and gear shifter for Euro Truck Simulator 2, built from microcontrollers, potentiometers and enclosures I modelled in 3D.</p>" },
   { cat: "code hardware", tagline: "Computer vision", uses: "ESP32-CAM|Computer vision|Arduino C++", art: vid("wiring"), tag: "Computer vision", title: "AI sorting bin", short: "An ESP32-CAM bin that sees what you drop in and sorts it.", long: "<p>An ESP32-CAM waste-sorting bin that recognises objects and sends each one to the right compartment automatically.</p>" },
@@ -327,14 +337,15 @@ const builds = [
   { cat: "garage", tagline: "Garage", uses: "Derailleur tuning|Brake servicing|Vinyl wrapping", art: vid("bike"), tag: "Garage", title: "Raleigh 21-speed", short: "Tuned, serviced and wrapped in custom vinyl.", long: "<p>A 21-speed Raleigh with derailleur adjustment, brake servicing, gear tuning and a custom vinyl wrap. I do car vinyl wraps too.</p>" },
   { cat: "garage", tagline: "In progress", uses: "4E-FE|4A-GE Blacktop|Corolla EE111", art: vid("ee111"), tag: "Automotive", title: "Toyota engine study", short: "The 4E-FE, the 4A-GE Blacktop and a Corolla EE111 plan.", long: "<p>Studying the 4E-FE and 4A-GE Blacktop engines, with long-term performance-tuning plans for a Corolla EE111.</p>" }
 ];
-const filt = [["all", "All", 8], ["hardware", "Hardware", 4], ["physics", "Physics", 1], ["code", "Code &amp; IoT", 3], ["audio", "Audio", 3], ["garage", "Garage", 2]];
+const filt = [["all", "All"], ["edits", "Car edits"], ["hardware", "Hardware"], ["physics", "Physics"], ["code", "Code &amp; IoT"], ["audio", "Audio"], ["garage", "Garage"]]
+  .map(([f, t]) => [f, t, builds.filter((o) => f === "all" || o.cat.split(" ").includes(f)).length]);
 const tool = (k, h, items) => `<article class="gcard" data-reveal><p class="small">${k}</p><h3>${h}</h3><ul>${items.map((i) => `<li>${i}</li>`).join("")}</ul></article>`;
 
 page("work.html", {
   title: "Builds — Doorgesh",
-  desc: "Doorgesh's builds: amp and sub systems, The Ionic Engine, a sim-racing wheel, an AI sorting bin, music-reactive LEDs and more.",
+  desc: "Doorgesh's builds: amp and sub systems, The Ionic Engine, a sim-racing wheel, an AI sorting bin, music-reactive LEDs, car edits and more.",
   active: "Builds",
-  main: `${phead(mood("argb").replace('sizes="(max-width:900px) 100vw, 60vw"', 'sizes="100vw"'), "<b>02</b> Builds", "The builds", "Everything here I wired, coded and tested myself. Pick a filter, or open a build for the story.",
+  main: `${phead(mood("argb").replace('sizes="(max-width:900px) 100vw, 60vw"', 'sizes="100vw"'), "<b>02</b> Builds", "The builds", "Everything here I wired, coded, tested or edited myself. Pick a filter, or open a build for the story.",
     `<div class="filters" role="group" aria-label="Filter builds">${filt.map(([f, t, n], i) => `<button type="button" data-f="${f}" aria-pressed="${i === 0}">${t}<i>${n}</i></button>`).join("")}</div>`)}
 
 <section class="sec sec--tight" aria-label="Builds">

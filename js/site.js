@@ -151,10 +151,12 @@
           m.muted = true; m.loop = true; m.playsInline = true; m.setAttribute("playsinline", "");
           m.poster = art.poster; m.src = art.dataset.src;
           if (!reduce) m.autoplay = true;
+          if (c.dataset.sound) { m.controls = true; m.setAttribute("aria-label", $("h3", c).textContent); }   // clips worth hearing get a player (it starts muted)
         } else {
           m = document.createElement("img");
           m.src = art.currentSrc || art.src; m.alt = "";
         }
+        mMedia.className = "modal__media" + (c.dataset.sound ? " modal__media--" + c.dataset.sound : "");
         mMedia.innerHTML = ""; mMedia.appendChild(m);
         mTag.textContent = c.dataset.tagline;
         mTitle.textContent = $("h3", c).textContent;

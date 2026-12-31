@@ -584,3 +584,9 @@ ul,ol{padding:0;list-style:none}
 /* touch screens scroll natively: an up/down swipe on the photo deck scrolls the page, a sideways drag still throws the photo */
 @media (pointer:coarse){.card{touch-action:pan-y}}
 .form textarea{overscroll-behavior:contain}
+/* clips with sound: show the whole picture, not a crop */
+.modal__media--tall,.modal__media--wide{aspect-ratio:auto;background:#000;display:grid;place-items:center}
+.modal__media--tall video,.modal__media--wide video{object-fit:contain}
+.modal__media--tall video{height:min(78svh,720px)}
+.modal__media--wide video{height:auto}
+@media (max-width:900px){.modal__media--tall video{height:56svh}}
